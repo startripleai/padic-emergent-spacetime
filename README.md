@@ -14,7 +14,7 @@ Regularizing complex Riemann zeta Euler factors at resonance nodes via a Planck-
 
 ### 2. UV Finiteness & Asymptotic Freedom
 
-A discrete renormalization-group (RG) flow across ultrametric shells yields one-loop asymptotic freedom in the non-Abelian ($p=3$) color sector ($b_p = \frac{11p - 2N_f}{12\pi \ln p} > 0 for \(N_f \le 16$), while the strong ultrametric triangle inequality eliminates multi-loop UV divergences without ad-hoc counterterms.
+A discrete renormalization-group (RG) flow across ultrametric shells yields one-loop asymptotic freedom in the non-Abelian ($p=3$) color sector ($b_p = \frac{11p - 2N_f}{12\pi \ln p} > 0 for N_f \le 16$), while the strong ultrametric triangle inequality eliminates multi-loop UV divergences without ad-hoc counterterms.
 
 ### 3. Cosmological Dynamics & Falsifiable CMB Signatures
 
