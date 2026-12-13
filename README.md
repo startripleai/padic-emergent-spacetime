@@ -20,13 +20,16 @@ A discrete renormalization-group (RG) flow across ultrametric shells yields one-
 
 **Inflation & Dark Energy:** Primordial phase-locking ($\sigma \to 1^+$) drives de Sitter inflation, while late-time aperiodic prime interference ($\sigma > 1$) coupled with non-local holographic dilution across the cosmological future event horizon ($N_H^{-1} \sim 10^{-123}\text{--}10^{-124}$) reproduces the observed dark energy density ($w_{\text{vac}} \to -1$) without fine-tuning.
 
-**CMB Predictions:** Predicts log-periodic prime harmonics locked at irrational ratios ($\ln 2 : \ln 3 : \ln 5 : \ln 7$) in ($C_{\ell }^{TT}$) residuals and resonant bispectrum non-Gaussianity ($(f_{\text{NL}}^{\text{res}} \sim \mathcal{O}(1\text{--}10)$) within the Planck-allowed window ($1.8 \le \sigma \le 2.5$) and ($2.0 \le \gamma \le 35.0$), directly testable by LiteBIRD and CMB-S4.
+**CMB Predictions:** Predicts log-periodic prime harmonics locked at irrational ratios ($\ln 2 : \ln 3 : \ln 5 : \ln 7$) in ($C_{\ell }^{TT}$) residuals and resonant bispectrum non-Gaussianity 
+$`(f_{\mathrm{NL}}^{\mathrm{res}} \sim \mathcal{O}(1\text{--}10))`$
+
+($(f_{\text{NL}}^{\text{res}} \sim \mathcal{O}(1\text{--}10)$) within the Planck-allowed window ($1.8 \le \sigma \le 2.5$) and ($2.0 \le \gamma \le 35.0$), directly testable by LiteBIRD and CMB-S4.
 
 ### 4. Standard Model Lie Algebras, GUE Quantum Chaos & Flavor Physics
 
 Analytical continuation to the Riemann critical line ($\sigma = 1/2$) links CPT unitarity to critical-line spectral symmetry, while Heisenberg uncertainty fluctuations ($\sigma = 1/2 + \delta\sigma$) generate chiral condensation ($\langle\bar{\psi}\psi\rangle \propto \delta\sigma$), continuous $𝔰𝔲(2)_L \oplus 𝔰𝔲(3)_C$ Lie algebras from Bruhat–Tits tree boundaries, and an exponential fermion mass ladder $`(m_{p,k} \propto p^{k/2}/(k\ln p))`$.
 
-**Why 3 Generations?** Normalized spacings between the lowest three Riemann zeros ($s_1 \approx 1.27, s_2 \approx 0.73$) straddle the peak of the Gaussian Unitary Ensemble (GUE) level-repulsion distribution, preventing ($s \to 0$) degeneracy and separating fermions into three distinct chiral families ($k \le 34$).
+**Why 3 Generations?** Normalized spacings between the lowest three Riemann zeros ($s_1 \approx 1.27, \, s_2 \approx 0.73$) straddle the peak of the Gaussian Unitary Ensemble (GUE) level-repulsion distribution, preventing ($s \to 0$) degeneracy and separating fermions into three distinct chiral families ($k \le 34$).
 
 Neutrino Sector & Leptogenesis: Löwdin symmetric orthogonalization combined with electroweak Higgs rotation yields an exact unitary PMNS matrix ($\max \vert{}U^\dagger U - \mathbb{I}\vert{} < 3 \times 10^{-15}$) matching PDG 2024 best-fit angles and Dirac CP violation ($\delta_{\text{CP}} \simeq 197^\circ\), \(J_{\text{CP}} = -0.0097$) driving primordial leptogenesis). Exponential phase-trapping predicts a Normal Ordering neutrino mass sum of ($\sum m_\nu \simeq 0.0589\text{ eV}$) ($R_\nu \simeq 33.89$), testable by CMB-S4 and Euclid.
 
