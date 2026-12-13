@@ -28,10 +28,10 @@ If you find this work useful in your research, please cite:
 @article{Oh2026padic,
   title   = {Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels},
   author  = {Oh, D. H.},
-  journal = {arXiv preprint arXiv:2612.xxxxx},
+  journal = {preprint zenodo.25141309},
   year    = {2026},
-  eprint  = {2612.xxxxx},
-  archivePrefix = {arXiv},
+  publisher = {Zenodo},
+  doi     = {10.5281/zenodo.25141309},
   primaryClass  = {hep-th}
 }
 ```
