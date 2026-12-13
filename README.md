@@ -62,7 +62,6 @@ cd padic-emergent-spacetime
 # 2. Launch the target notebook environments inside VS Code or Jupyter
 jupyter notebook padic_verify_results09.ipynb
 ```
-python code/padic_verify_results09.ipynb[`padic_verify_results09.ipynb`](padic_verify_results09.ipynb)
 
 Run all active cells sequentially within each notebook to reproduce the verified physical bounds and output graphic files directly into your local workspace directory.
 
