@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the LaTeX manuscript, numerical verification scripts, and presentation materials for our unified number-theoretic quantum gravity framework. We demonstrate how a fundamental zero-dimensional, discrete, non-Archimedean ($p$-adic) microstructure at sub-Planckian scales constructively emerges into macroscopic (3+1)-dimensional Lorentzian spacetime, achieves ultraviolet (UV) finiteness and asymptotic freedom, and generates the Standard Model gauge Lie algebras, fermion mass hierarchy, flavor mixing, and dark matter sector.
+This repository contains the numerical verification scripts, and presentation materials for the unified number-theoretic quantum gravity framework. We demonstrate how a fundamental zero-dimensional, discrete, non-Archimedean ($p$-adic) microstructure at sub-Planckian scales constructively emerges into macroscopic (3+1)-dimensional Lorentzian spacetime, achieves ultraviolet (UV) finiteness and asymptotic freedom, and generates the Standard Model gauge Lie algebras, fermion mass hierarchy, flavor mixing, and dark matter sector.
 
 ## Key Theoretical & Observational Highlights
 
