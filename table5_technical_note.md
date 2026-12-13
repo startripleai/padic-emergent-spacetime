@@ -1,13 +1,13 @@
 # Technical Note: Octave Geometric Scaling at \(\sigma = 2.00\) in Table V
 
-This note documents the exact mathematical derivation and physical interpretation behind the scaling factor observed at the ($\sigma = 2.00$) row in Table V (Collective Prime Coherence Window at ($p_0^* = 4.12 \times 10^{10}$) of our manuscript, "Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels".
+This note documents the exact mathematical derivation and physical interpretation behind the scaling factor observed at the $`\sigma = 2.00`$ row in Table V (Collective Prime Coherence Window at ($`p_0^* = 4.12 \times 10^{10}`$) of our manuscript, "Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels".
 
 ## 1. Overview
 
 In Table V, the ($\sigma = 2.00$) row exhibits an effective factor of ($\approx 1/2$) relative to naive constant-step power-law extrapolation from the intermediate ($\Delta\sigma = 0.30$) rows ($\sigma \in \{1.20, 1.50, 1.80\}$):
 
 | Dimension $\sigma$ |	Single $w_{p_{0}^{*}}$	| Incoherent $`\Delta\mathcal{E}_{\text{incoh}}`$	| Coherent $`\Delta\mathcal{E}_{\text{coh}}$ |
-| :--- | :--- | :--- |
+| :--- | :--- | :--- | :--- |
 |1.05 | $2.26 \times 10^{-20}$	| $1.68 \times 10^{-15}$ |	$2.48 \times 10^{-2}$ |
 
 \(1.20\)
