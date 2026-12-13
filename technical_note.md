@@ -28,19 +28,19 @@ At the final row ($\sigma = 1.80 \to 2.00$), the increment narrows to $\Delta\si
 
 In Eq. (41) of the manuscript, integrating the Chebyshev-aligned prime modes over the octave interval $`I = [p_0^*, 2p_0^*]`$ produces an $`\mathcal{O}(1)`$ geometric factor $G(\sigma)$:
 
-$G(\sigma )=\frac{1-2^{1-2\sigma }}{2\sigma -1}$
+$$G(\sigma )=\frac{1-2^{1-2\sigma }}{2\sigma -1}$$
 
 Near the inflationary relaxation threshold ($\sigma = 1.05$):
 
-$G(1.05)=\frac{1-2^{-1.10}}{1.10}\approx 0.671$
+$$G(1.05)=\frac{1-2^{-1.10}}{1.10}\approx 0.671$$
 
 At the two-dimensional Euclidean boundary value ($\sigma = 2.00$), the denominator reduces cleanly to the integer $2(2) - 1 = 3$:
 
-$G(2.00)=\frac{1-2^{-3}}{3}=\frac{7}{24}\approx 0.2917$
+$$G(2.00)=\frac{1-2^{-3}}{3}=\frac{7}{24}\approx 0.2917$$
 
 Taking the ratio between the two regimes gives:
 
-$\frac{G(2.00)}{G(1.05)}=\frac{0.2917}{0.671}\approx 0.435\sim \frac{1}{2}$
+$$\frac{G(2.00)}{G(1.05)}=\frac{0.2917}{0.671}\approx 0.435\sim \frac{1}{2}$$
 
 Thus, the geometric prefactor naturally drops by approximately a factor of $1/2$ at $\sigma = 2.00$.
 
