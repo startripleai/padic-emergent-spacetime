@@ -6,7 +6,7 @@ This note documents the exact mathematical derivation and physical interpretatio
 
 In Table V, the $\sigma = 2.00$ row exhibits an effective factor of $\approx 1/2$ relative to naive constant-step power-law extrapolation from the intermediate $\Delta\sigma = 0.30$ rows ($\sigma \in \{1.20, 1.50, 1.80\}$):
 
-| Dimension $\sigma$ |	Single $w_{p_{0}^{*}}$	| Incoherent $`\Delta\mathcal{E}_{\text{incoh}}`$	| Coherent $`\Delta\mathcal{E}_{\text{coh}}$ |
+| Dimension $\sigma$ |	Single $w_{p_{0}^{*}}$	| Incoherent $`\Delta\mathcal{E}_{\text{incoh}}`$	| Coherent $`\Delta\mathcal{E}_{\text{coh}}`$ |
 | :--- | :--- | :--- | :--- |
 | 1.05 | $2.26 \times 10^{-20}$	| $1.68 \times 10^{-15}$ | $2.48 \times 10^{-2}$ |
 | 1.20 | $8.37 \times 10^{-24}$ | $6.23 \times 10^{-19}$ | $4.58 \times 10^{-5}$ |
@@ -14,7 +14,7 @@ In Table V, the $\sigma = 2.00$ row exhibits an effective factor of $\approx 1/2
 | 1.80 | $1.57 \times 10^{-37}$ | $1.17 \times 10^{-32}$ | $8.60 \times 10^{-19}$ |
 | 2.00 | $2.10 \times 10^{-42}$ | $1.56 \times 10^{-37}$ | $1.15 \times 10^{-23}$ |
 
-This transition is not an arbitrary adjustment, but arises from the intersection of two exact analytical properties of the octave integral at \(\sigma = 2.00\).
+This transition is not an arbitrary adjustment, but arises from the intersection of two exact analytical properties of the octave integral at $\sigma = 2.00$.
 
 2. Mathematical Origin: Intersection of Two Scaling Criteria
 
