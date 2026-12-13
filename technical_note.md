@@ -46,7 +46,12 @@ Thus, the geometric prefactor naturally drops by approximately a factor of $1/2$
 
 ## 3. Physical Significance: Complete Late-Universe Vacuum Screening
 
-1. Matching the 2D Holographic Horizon Scaling:
-The value \(\sigma = 2.00\) corresponds to the two-dimensional holographic surface scaling (\(R_{E}^{2}\)) governing late-time cosmic horizon degrees of freedom (\(N_H \propto R_E^2 / \Delta L_{\text{eff}}^2\)).
-2. Suppression of Post-Recombination Anomalies:
-Because \(G(\sigma)\) drops by \(\sim 1/2\) alongside the steep \((p_0^*)^{1 - 2\sigma}\) attenuation, the coherent vacuum energy perturbation falls to \(\Delta\mathcal{E}_{\text{coh}} = 1.15 \times 10^{-23}\) at \(\sigma = 2.00\). This guarantees that once primordial scalar perturbations (\(\sqrt{A_s} \approx 4.58 \times 10^{-5}\) at \(\sigma = 1.20\)) and dark matter condensates are seeded, collective prime-coherence anomalies are completely screened in the late Universe without disturbing macroscopic spatial flatness or CMB isotropy.
+### 3.1. Matching the 2D Holographic Horizon Scaling:
+
+The value $\sigma = 2.00$ corresponds to the two-dimensional holographic surface scaling ($R_{E}^{2}$) governing late-time cosmic horizon degrees of freedom ($`N_H \propto R_E^2 / \Delta L_{\text{eff}}^2`$).
+
+### 3.2. Suppression of Post-Recombination Anomalies:
+
+Because $G(\sigma)$ drops by $\sim 1/2$ alongside the steep $`\(p_0^*)^{1 - 2\sigma}`$ attenuation, the coherent vacuum energy perturbation falls to $`\Delta\mathcal{E}_{\text{coh}} = 1.15 \times 10^{-23}`$ at $\sigma = 2.00$. This guarantees that once primordial scalar perturbations ($\sqrt{A_s} \approx 4.58 \times 10^{-5}$ at $\sigma = 1.20$) and dark matter condensates are seeded, collective prime-coherence anomalies are completely screened in the late Universe without disturbing macroscopic spatial flatness or CMB isotropy.
+
+---
