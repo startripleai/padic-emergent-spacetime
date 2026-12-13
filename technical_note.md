@@ -22,7 +22,7 @@ This transition arises from the intersection of two exact analytical properties 
 
 Across the intermediate rows ($\sigma = 1.20 \to 1.50 \to 1.80$), the effective dimension increases in uniform increments of $\Delta\sigma = 0.30$. When fitting an effective octave centroid base ($p_{\text{oct}} \approx 2.745 \times 10^{11}$) across those $\Delta\sigma = 0.30$ steps, slight rounding in the effective base accumulates.
 
-At the final row ($\sigma = 1.80 \to 2.00$), the increment narrows to $\Delta\sigma = 0.20$. Evaluating the exact power-law attenuation $(p_0^*)^{-2\Delta\sigma}\)$ directly from the fundamental critical prime scale $p_0^* = 4.12 \times 10^{10}$ yields $w_{p_0^*} = 2.10 \times 10^{-42}$ without accumulated step-extrapolation drift.
+At the final row ($\sigma = 1.80 \to 2.00$), the increment narrows to $\Delta\sigma = 0.20$. Evaluating the exact power-law attenuation $`(p_0^*)^{-2\Delta\sigma}`$ directly from the fundamental critical prime scale $p_0^* = 4.12 \times 10^{10}$ yields $w_{p_0^*} = 2.10 \times 10^{-42}$ without accumulated step-extrapolation drift.
 
 ### 2.2 Convergence of the Octave Geometric Factor $G(\sigma)$
 
