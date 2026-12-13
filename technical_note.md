@@ -26,7 +26,7 @@ At the final row ($\sigma = 1.80 \to 2.00$), the increment narrows to $\Delta\si
 
 ### 2.2 Convergence of the Octave Geometric Factor $G(\sigma)$
 
-In Eq. (41) of the manuscript, integrating the Chebyshev-aligned prime modes over the octave interval $I = [p_0^*, 2p_0^*]$ produces an $`\mathcal{O}(1)`$ geometric factor $G(\sigma)$:
+In Eq. (41) of the manuscript, integrating the Chebyshev-aligned prime modes over the octave interval $`I = [p_0^*, 2p_0^*]`$ produces an $`\mathcal{O}(1)`$ geometric factor $G(\sigma)$:
 
 $G(\sigma )=\frac{1-2^{1-2\sigma }}{2\sigma -1}$
 
