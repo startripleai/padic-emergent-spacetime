@@ -35,7 +35,7 @@ Analytical continuation to the Riemann critical line ($\sigma = 1/2$) links CPT 
 
 ## Numerical Verification & Technical Notes
 
-All numerical results in Tables I–V, the exact unitary PMNS matrix (Eqs. 35–36), and the Normal Ordering neutrino mass sum (0.0589 eV) can be independently reproduced by running:
+All numerical results in Tables I–V, the unitary PMNS matrix (Eqs. 35–36), and the Normal Ordering neutrino mass sum (0.0589 eV) can be independently reproduced by running:
 
 python code/padic_verify_results09.ipynb[`padic_verify_results09.ipynb`](Verify_Results)
 
