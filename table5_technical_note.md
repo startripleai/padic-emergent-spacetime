@@ -8,8 +8,8 @@ In Table V, the ($\sigma = 2.00$) row exhibits an effective factor of ($\approx 
 
 | Dimension $\sigma$ |	Single $w_{p_{0}^{*}}$	| Incoherent $`\Delta\mathcal{E}_{\text{incoh}}`$	| Coherent $`\Delta\mathcal{E}_{\text{coh}}$ |
 | :--- | :--- | :--- |
-\(1.05\)
-	\(2.26 \times 10^{-20}\)	\(1.68 \times 10^{-15}\)	\(2.48 \times 10^{-2}\)
+|1.05 | $2.26 \times 10^{-20}$	| $1.68 \times 10^{-15}$ |	$2.48 \times 10^{-2}$ |
+
 \(1.20\)
 	\(8.37 \times 10^{-24}\)	\(6.23 \times 10^{-19}\)	\(4.58 \times 10^{-5}\)
 \(1.50\)
