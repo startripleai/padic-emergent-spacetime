@@ -24,7 +24,9 @@ A discrete renormalization-group (RG) flow across ultrametric shells yields one-
 
 ### 4. Standard Model Lie Algebras, GUE Quantum Chaos & Flavor Physics
 
-Analytical continuation to the Riemann critical line ($\sigma = 1/2$) links CPT unitarity to critical-line spectral symmetry, while Heisenberg uncertainty fluctuations ($\sigma = 1/2 + \delta\sigma$) generate chiral condensation ($\langle\bar{\psi}\psi\rangle \propto \delta\sigma$), continuous $(\mathfrak{su}(2)_L \oplus \mathfrak{su}(3)_C)$
+Analytical continuation to the Riemann critical line ($\sigma = 1/2$) links CPT unitarity to critical-line spectral symmetry, while Heisenberg uncertainty fluctuations ($\sigma = 1/2 + \delta\sigma$) generate chiral condensation ($\langle\bar{\psi}\psi\rangle \propto \delta\sigma$), continuous $(𝔰𝔲(2)_L \oplus 𝔰𝔲(3)_C)$
+
+$(\mathfrak{su}(2)_L \oplus \mathfrak{su}(3)_C)$
 Lie algebras from Bruhat–Tits tree boundaries, and an exponential fermion mass ladder ($m_{p,k} \propto p^{k/2}/(k\ln p)$).
 
 Why 3 Generations? Normalized spacings between the lowest three Riemann zeros ($s_1 \approx 1.27$), ($s_2 \approx 0.73$) straddle the peak of the Gaussian Unitary Ensemble (GUE) level-repulsion distribution, preventing ($s \to 0$) degeneracy and separating fermions into three distinct chiral families ($k \le 34$).
