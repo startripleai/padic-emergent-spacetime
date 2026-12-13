@@ -39,7 +39,7 @@ All numerical results in Tables I–V, the unitary PMNS matrix (Eqs. 35–36), a
 
 python code/padic_verify_results09.ipynb[`padic_verify_results09.ipynb`](padic_verify_results09.ipynb)
 
-python code/Equation-to-Figure Generation Script12.ipynb[`Equation-to-Figure Generation Script12.ipynb`](Equation-to-Figure Generation Script12.ipynb)
+python code/Equation-to-Figure_Generation12.ipynb[`Equation-to-Figure_Generation12.ipynb`](Equation-to-Figure_Generation12.ipynb)
 
 For a detailed analytical breakdown of the octave geometric factor $`G(\sigma) = \frac{1 - 2^{1-2\sigma}}{2\sigma - 1}`$ and late-universe vacuum screening at $\sigma = 2.00$ in Table V, see the Table V Technical Note.[`technical_note.md`](technical_note.md)
 
