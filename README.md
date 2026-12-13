@@ -1,10 +1,10 @@
-Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete \(p\)-adic Energy Levels
+#Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete \(p\)-adic Energy Levels
 
-Overview
+##Overview
 
 This repository contains the LaTeX manuscript, numerical verification scripts, and presentation materials for our unified number-theoretic quantum gravity framework. We demonstrate how a fundamental zero-dimensional, discrete, non-Archimedean (\(p\)-adic) microstructure at sub-Planckian scales constructively emerges into macroscopic \((3+1)\)-dimensional Lorentzian spacetime, achieves ultraviolet (UV) finiteness and asymptotic freedom, and generates the Standard Model gauge Lie algebras, fermion mass hierarchy, flavor mixing, and dark matter sector.
 
-Key Theoretical & Observational Highlights
+##Key Theoretical & Observational Highlights
 
 1. Emergent \(SO(3,1)\) Lorentz Invariance & Singularity Resolution
 	• Ergodic wave interference across the three primary incommensurate prime channels (\(p \in \{2, 3, 5\}\)) synthesizes a minimal 3D spatial volume element (\(\Delta V_{\text{eff}} = \Delta L_{\text{eff}}^3\)) and suppresses Lorentz-violating operators by \((\Delta L_{\text{eff}}/L)^2 \lesssim 10^{-32}\text{--}10^{-60}\) in the infrared limit.
@@ -20,10 +20,11 @@ Key Theoretical & Observational Highlights
 	• Neutrino Sector & Leptogenesis: Löwdin symmetric orthogonalization combined with electroweak Higgs rotation yields an exact unitary PMNS matrix (\(\max \vert{}U^\dagger U - \mathbb{I}\vert{} < 3 \times 10^{-15}\)) matching PDG 2024 best-fit angles and Dirac CP violation (\(\delta_{\text{CP}} \simeq 197^\circ\), \(J_{\text{CP}} = -0.0097\) driving primordial leptogenesis). Exponential phase-trapping predicts a Normal Ordering neutrino mass sum of \(\sum m_\nu \simeq 0.0589\text{ eV}\) (\(R_\nu \simeq 33.89\)), testable by CMB-S4 and Euclid.
 	• Dark Matter Condensation: Collective Chebyshev bias reversal at the unique coherence window \(p_0^* \approx 4.12 \times 10^{10}\) (\(k^* \approx 35.3\), \(E^* \approx 6.01 \times 10^{13}\text{ GeV}\)) transitions discrete particle states into electromagnetically decoupled dark matter condensates and primordial scalar density seeds (\(\sqrt{A_s} \approx 4.58 \times 10^{-5}\)).
 
-Citation
+##Citation
 
 If you find this work useful in your research, please cite:
-bibtex
+
+```bibtex
 @article{Oh2026padic,
   title   = {Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels},
   author  = {Oh, D. H.},
@@ -33,3 +34,14 @@ bibtex
   archivePrefix = {arXiv},
   primaryClass  = {hep-th}
 }
+```
+
+---
+
+## ⚖️ Intellectual Property & Licensing
+
+* **License:** Openly distributed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** legal framework.
+* **Requirement:** Any academic derivative or industrial application must feature clear attribution linking back to the relevant Zenodo DOI registry.
+* **Priority Anchor:** Intellectual priority is locked to the Dec 2026 publication logs on Zenodo.
+
+Copyright (c) 2026 Dong Hoon Oh. All Rights Reserved.
