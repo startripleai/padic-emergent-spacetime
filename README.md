@@ -33,6 +33,36 @@ Analytical continuation to the Riemann critical line ($\sigma = 1/2$) links CPT 
 
 **Dark Matter Condensation:** Collective Chebyshev bias reversal at the unique coherence window $p_0^* \approx 4.12 \times 10^{10}$ ($k^* \approx 35.3$, $E^* \approx 6.01 \times 10^{13}\text{ GeV}$) transitions discrete particle states into electromagnetically decoupled dark matter condensates and primordial scalar density seeds ($\sqrt{A_s} \approx 4.58 \times 10^{-5}$).
 
+## Numerical Verification & Technical Notes
+
+All numerical results in Tables I–V, the exact unitary PMNS matrix (Eqs. 35–36), and the Normal Ordering neutrino mass sum (0.0589 eV) can be independently reproduced by running:
+
+python code/padic_verify_results09.ipynb[`padic_verify_results09.ipynb`](Verify_Results)
+
+For a detailed analytical breakdown of the octave geometric factor $`G(\sigma) = \frac{1 - 2^{1-2\sigma}}{2\sigma - 1}`$ and late-universe vacuum screening at $\sigma = 2.00$ in Table V, see the Table V Technical Note.[`technical_note.md`](technical_note.md)
+
+## 🛠️ Installation & Usage
+
+### Prerequisites
+The core execution pipeline requires a standardized mathematical computing environment:
+* **Python 3.10+**
+* **NumPy** (Tensor matrix array operations)
+* **Matplotlib** (Geometric rendering and plot mapping)
+
+### Quick Start Pipeline
+Execute the following commands in your host terminal architecture to clone the repository and initialize the visualization kernels:
+
+```bash
+# 1. Clone the master simulation tree
+git clone https://github.com
+cd padic-emergent-spacetime
+
+# 2. Launch the target notebook environments inside VS Code or Jupyter
+jupyter notebook padic_verify_results09.ipynb
+```
+python code/padic_verify_results09.ipynb[`padic_verify_results09.ipynb`](Verify_Results)
+
+Run all active cells sequentially within each notebook to reproduce the verified physical bounds and output graphic files directly into your local workspace directory.
 
 ## Citation
 
