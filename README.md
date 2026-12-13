@@ -6,23 +6,23 @@ This repository contains the numerical verification scripts, and presentation ma
 
 ## Key Theoretical & Observational Highlights
 
-# 1. Emergent $SO(3,1)$ Lorentz Invariance & Singularity Resolution
+### 1. Emergent $SO(3,1)$ Lorentz Invariance & Singularity Resolution
 
 Ergodic wave interference across the three primary incommensurate prime channels ($p \in \{2, 3, 5\}$) synthesizes a minimal 3D spatial volume element ($\Delta V_{\text{eff}} = \Delta L_{\text{eff}}^3$) and suppresses Lorentz-violating operators by ($\Delta L_{\text{eff}}/L)^2 \lesssim 10^{-32}\text{--}10^{-60}$) in the infrared limit.
 
 Regularizing complex Riemann zeta Euler factors at resonance nodes via a Planck-scale quantum decoherence width ($\Gamma _{p}$) proves strict boundedness of the Kretschmann curvature scalar ($K \equiv R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma} \le K_{\max} < \infty$), resolving Big Bang and black hole singularities into a geodesically complete de Sitter core.
 
-# 2. UV Finiteness & Asymptotic Freedom
+### 2. UV Finiteness & Asymptotic Freedom
 
 A discrete renormalization-group (RG) flow across ultrametric shells yields one-loop asymptotic freedom in the non-Abelian ($p=3$) color sector ($b_p = \frac{11p - 2N_f}{12\pi \ln p} > 0\) for \(N_f \le 16$), while the strong ultrametric triangle inequality eliminates multi-loop UV divergences without ad-hoc counterterms.
 
-# 3. Cosmological Dynamics & Falsifiable CMB Signatures
+### 3. Cosmological Dynamics & Falsifiable CMB Signatures
 
 Inflation & Dark Energy: Primordial phase-locking ($\sigma \to 1^+$) drives de Sitter inflation, while late-time aperiodic prime interference ($\sigma > 1$) coupled with non-local holographic dilution across the cosmological future event horizon ($N_H^{-1} \sim 10^{-123}\text{--}10^{-124}$) reproduces the observed dark energy density ($w_{\text{vac}} \to -1$) without fine-tuning.
 
 CMB Predictions: Predicts log-periodic prime harmonics locked at irrational ratios ($\ln 2 : \ln 3 : \ln 5 : \ln 7$) in ($C_{\ell }^{TT}$) residuals and resonant bispectrum non-Gaussianity ($(f_{\text{NL}}^{\text{res}} \sim \mathcal{O}(1\text{--}10)$) within the Planck-allowed window ($1.8 \le \sigma \le 2.5$) and ($2.0 \le \gamma \le 35.0$), directly testable by LiteBIRD and CMB-S4.
 
-# 4. Standard Model Lie Algebras, GUE Quantum Chaos & Flavor Physics
+### 4. Standard Model Lie Algebras, GUE Quantum Chaos & Flavor Physics
 
 Analytical continuation to the Riemann critical line ($\sigma = 1/2$) links CPT unitarity to critical-line spectral symmetry, while Heisenberg uncertainty fluctuations ($\sigma = 1/2 + \delta\sigma$) generate chiral condensation ($\langle\bar{\psi}\psi\rangle \propto \delta\sigma$), continuous ($\mathfrak{su}(2)_L \oplus \mathfrak{su}(3)_C$) Lie algebras from Bruhat–Tits tree boundaries, and an exponential fermion mass ladder ($m_{p,k} \propto p^{k/2}/(k\ln p)$).
 
