@@ -71,7 +71,7 @@ If you find this work useful in your research, please cite:
 
 ```bibtex
 @article{Oh2026padic,
-  title   = {Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels},
+  title   = {Emergence of Three-Dimensional Lörentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels},
   author  = {Oh, D. H.},
   journal = {preprint zenodo.25141309},
   year    = {2026},
