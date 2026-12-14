@@ -1,8 +1,8 @@
-# Emergence of Three-Dimensional Lörentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels
+# Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels
 
 ## Overview
 
-This repository contains the numerical verification scripts, and presentation materials for the unified number-theoretic quantum gravity framework. We demonstrate how a fundamental zero-dimensional, discrete, non-Archimedean ($p$-adic) microstructure at sub-Planckian scales constructively emerges into macroscopic (3+1)-dimensional Lörentzian spacetime, achieves ultraviolet (UV) finiteness and asymptotic freedom, and generates the Standard Model gauge Lie algebras, fermion mass hierarchy, flavor mixing, and dark matter sector.
+This repository contains the numerical verification scripts, and presentation materials for the unified number-theoretic quantum gravity framework. We demonstrate how a fundamental zero-dimensional, discrete, non-Archimedean ($p$-adic) microstructure at sub-Planckian scales constructively emerges into macroscopic (3+1)-dimensional Lorentzian spacetime, achieves ultraviolet (UV) finiteness and asymptotic freedom, and generates the Standard Model gauge Lie algebras, fermion mass hierarchy, flavor mixing, and dark matter sector.
 
 ## Key Theoretical & Observational Highlights
 
@@ -71,7 +71,7 @@ If you find this work useful in your research, please cite:
 
 ```bibtex
 @article{Oh2026padic,
-  title   = {Emergence of Three-Dimensional Lörentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels},
+  title   = {Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels},
   author  = {Oh, D. H.},
   journal = {preprint zenodo.25141309},
   year    = {2026},
