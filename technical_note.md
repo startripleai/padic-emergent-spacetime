@@ -1,6 +1,6 @@
 # Technical Note: Octave Geometric Scaling in Table V
 
-This note documents the mathematical derivation and physical interpretation behind the scaling factor observed at the $`\sigma = 2.00`$ row in Table V (Collective Prime Coherence Window at $`p_0^* = 4.12 \times 10^{10}`$) of our manuscript, "Emergence of Three-Dimensional Lörentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels".
+This note documents the mathematical derivation and physical interpretation behind the scaling factor observed at the $`\sigma = 2.00`$ row in Table V (Collective Prime Coherence Window at $`p_0^* = 4.12 \times 10^{10}`$) of our manuscript, "Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels".
 
 ## 1. Overview
 
