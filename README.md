@@ -1,4 +1,4 @@
-# Emergence of Three-Dimensional $`L\''orentzian`$ Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels
+# Emergence of Three-Dimensional $`L\"orentzian`$ Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels
 
 ## Overview
 
