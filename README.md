@@ -8,7 +8,7 @@ This repository contains the numerical verification scripts, and presentation ma
 
 | Publication Component | Academic Title | DOI |
 | :--- | :--- | :--- |
-| **Paper** | Spacetime and Gauge Emergence via Discrete \(p\)-adic Wave Interference | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141310.svg)](https://doi.org/10.5281/zenodo.25141310) |
+| **Paper** | Spacetime and Gauge Emergence via Discrete $p$-adic Wave Interference | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141310.svg)](https://doi.org/10.5281/zenodo.25141310) |
 
 ---
 
