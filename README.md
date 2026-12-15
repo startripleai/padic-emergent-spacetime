@@ -8,7 +8,7 @@ This repository contains the numerical verification scripts, and presentation ma
 
 | Publication Component | Academic Title | DOI |
 | :--- | :--- | :--- |
-| **Paper** | Spacetime and Gauge Emergence via Discrete $p$-adic Wave Interference | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141310.svg)](https://doi.org/10.5281/zenodo.25141310) |
+| **Paper** | Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141310.svg)](https://doi.org/10.5281/zenodo.25141310) |
 
 ---
 
