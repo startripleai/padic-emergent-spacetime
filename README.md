@@ -8,7 +8,7 @@ This repository contains the numerical verification scripts, and presentation ma
 
 | Publication Component | Academic Title | DOI |
 | :--- | :--- | :--- |
-| **Paper** | Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141310.svg)](https://doi.org/10.5281/zenodo.25141310) |
+| **Paper** | Emergence of $(3+1)$-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels} | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689770.svg)](https://doi.org/10.5281/zenodo.25689770) |
 
 ---
 
@@ -40,6 +40,15 @@ Analytical continuation to the Riemann critical line ($\sigma = 1/2$) links CPT 
 **Neutrino Sector & Leptogenesis:** Löwdin symmetric orthogonalization combined with electroweak Higgs rotation yields an exact unitary PMNS matrix ($\max \vert{}U^\dagger U - \mathbb{I}\vert{} < 3 \times 10^{-15}$) matching PDG 2024 best-fit angles and Dirac CP violation ($\delta_{\text{CP}} \simeq 197^\circ$, $J_{\text{CP}} = -0.0097$ driving primordial leptogenesis). Exponential phase-trapping predicts a Normal Ordering neutrino mass sum of $\sum m_\nu \simeq 0.0589\text{ eV}$ ($R_\nu \simeq 33.89$), testable by CMB-S4 and Euclid.
 
 **Dark Matter Condensation:** Collective Chebyshev bias reversal at the unique coherence window $p_0^* \approx 4.12 \times 10^{10}$ ($k^* \approx 35.3$, $E^* \approx 6.01 \times 10^{13}\text{ GeV}$) transitions discrete particle states into electromagnetically decoupled dark matter condensates and primordial scalar density seeds ($\sqrt{A_s} \approx 4.58 \times 10^{-5}$).
+
+
+## The key improvements in this revised version include:
+1. Asymptotic Convergence and Horizon Cutoff Bounds (Sec. II.B): We established rigorous convergence conditions for the prime-channel vacuum energy sum across all σ > 1 by introducing explicit asymptotic lower bounds on the quantum decoherence width \(\Gamma _{p}\) alongside an infrared cutoff on the future event horizon degrees of freedom \(N_H(t)\).
+2. Scope of Cosmological Singularity Resolution (Sec. II.B): We clarified that our proof of bounded Kretschmann curvature (\(K \le K_{\max} < \infty\)) applies strictly to initial homogeneous cosmological (Big Bang) singularities within the spatially flat FLRW metric, while explicitly noting the extension requirements for inhomogeneous black-hole interiors.
+3. Discrete Renormalization-Group Flow and Compact-Shell Finiteness (Sec. II.C): We corrected the sign convention in the discrete forward-difference RG beta function, clarified the phenomenological phase-space measure normalization, and demonstrated how the decomposition of fixed ultrametric shells \(S_{k}\) into (p-1) compact cosets regulates intra-shell multi-loop sub-divergences.
+4. Mathematical Bridge to Continuous Gauge Algebras (Sec. V.D): We explicitly formulated the derivation of the Standard Model gauge algebra \(\mathfrak{su}(3)_C \oplus \mathfrak{su}(2)_L \oplus \mathfrak{u}(1)_Y\) through an adelic place-correspondence ansatz (\(K_p \leftrightarrow K_\infty\)) and a concrete finite Hilbert-space Clifford--Weyl operator embedding on depth-1 cylinder subspaces.
+5. Separation of Inputs, Fitted Observables, and Predictions (Sec. V.C–V.F, Table III): We added a dedicated summary table (Table III) explicitly separating manually assigned discrete/continuous inputs, fitted observables, genuine parameter-free predictions, and effective degrees of freedom (\(\mathrm{dof}\)) across the charged-lepton, PMNS, and neutrino-mass sectors.
+6. Full Numerical and Notational Synchronization (Sec. V.G, Table VI): We synchronized all numerical evaluations of the collective prime coherence amplitude \(\Delta\mathcal{E}_{\mathrm{coh}}\) at \(p_0^* \approx 4.12 \times 10^{10}\) across all cosmic epochs and standardized dimensional terminology to (3+1)-dimensional Lorentzian spacetime throughout the manuscript.
 
 ## Numerical Verification & Technical Notes
 
@@ -79,11 +88,11 @@ If you find this work useful in your research, please cite:
 
 ```bibtex
 @article{Oh2026padic,
-  title   = {Emergence of Three-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels},
+  title   = {Emergence of $(3+1)$-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels},
   author  = {Oh, D. H.},
-  journal = {preprint zenodo.25141309},
+  journal = {10.5281/zenodo.25689770},
   year    = {2026},
-  doi     = {10.5281/zenodo.25141309},
+  doi     = {10.5281/zenodo.25689770},
   primaryClass  = {hep-th}
 }
 ```
