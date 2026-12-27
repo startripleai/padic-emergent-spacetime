@@ -16,13 +16,14 @@ Companion repository for Emergence of (3+1)-Dimensional Lorentzian Spacetime, As
 
 This project explores a number-theoretic quantum gravity framework in which discrete, zero-dimensional, non-Archimedean (p-adic) states below the Planck scale assemble into macroscopic (3+1)-dimensional Lorentzian spacetime via multi-prime wave interference.
 
-## The key improvements in this revised version include:
-1. Asymptotic Convergence and Horizon Cutoff Bounds (Sec. II.B): We established rigorous convergence conditions for the prime-channel vacuum energy sum across all σ > 1 by introducing explicit asymptotic lower bounds on the quantum decoherence width \(\Gamma _{p}\) alongside an infrared cutoff on the future event horizon degrees of freedom \(N_H(t)\).
-2. Scope of Cosmological Singularity Resolution (Sec. II.B): We clarified that our proof of bounded Kretschmann curvature (\(K \le K_{\max} < \infty\)) applies strictly to initial homogeneous cosmological (Big Bang) singularities within the spatially flat FLRW metric, while explicitly noting the extension requirements for inhomogeneous black-hole interiors.
-3. Discrete Renormalization-Group Flow and Compact-Shell Finiteness (Sec. II.C): We corrected the sign convention in the discrete forward-difference RG beta function, clarified the phenomenological phase-space measure normalization, and demonstrated how the decomposition of fixed ultrametric shells \(S_{k}\) into (p-1) compact cosets regulates intra-shell multi-loop sub-divergences.
-4. Mathematical Bridge to Continuous Gauge Algebras (Sec. V.D): We explicitly formulated the derivation of the Standard Model gauge algebra \(\mathfrak{su}(3)_C \oplus \mathfrak{su}(2)_L \oplus \mathfrak{u}(1)_Y\) through an adelic place-correspondence ansatz (\(K_p \leftrightarrow K_\infty\)) and a concrete finite Hilbert-space Clifford--Weyl operator embedding on depth-1 cylinder subspaces.
-5. Separation of Inputs, Fitted Observables, and Predictions (Sec. V.C–V.F, Table III): We added a dedicated summary table (Table III) explicitly separating manually assigned discrete/continuous inputs, fitted observables, genuine parameter-free predictions, and effective degrees of freedom (\(\mathrm{dof}\)) across the charged-lepton, PMNS, and neutrino-mass sectors.
-6. Full Numerical and Notational Synchronization (Sec. V.G, Table VI): We synchronized all numerical evaluations of the collective prime coherence amplitude \(\Delta\mathcal{E}_{\mathrm{coh}}\) at \(p_0^* \approx 4.12 \times 10^{10}\) across all cosmic epochs and standardized dimensional terminology to (3+1)-dimensional Lorentzian spacetime throughout the manuscript.
+## Revision Summary
+
+- **Regularization and horizon cutoff (Sec. II.B):** Requires either $`\Gamma_p \ge \Gamma_0 > 0`$ or $`\Gamma_p \ge \Gamma_0 p^{1-\sigma}(\ln p)^\alpha`$ ($`\alpha > 0`$) alongside $`N_H(t) \ge N_{H,\min} > 0`$ so Eq. (10) converges for every $`\sigma > 1`$.
+- **FLRW curvature scope (Sec. II.B):** Restricts the bounded invariant $`K \le K_{\max} < \infty`$ in Eq. (12) to spatially flat FLRW cosmology, leaving static or spinning black-hole interiors to separate analyses.
+- **Discrete RG flow (Sec. II.C):** Fixes Eq. (13) to $`\beta(g_p) = +\frac{2}{\ln p}[g_p(k) - g_p(k+1)]`$, notes the phenomenological $`2\pi / \ln p`$ factor, and regulates same-shell loops via $`p - 1`$ compact cosets.
+- **Gauge sector (Sec. V.D):** Connects $`K_p = \mathrm{PGL}(p, \mathbb{Z}_p)`$ to $`\mathfrak{su}(3)_C \oplus \mathfrak{su}(2)_L \oplus \mathfrak{u}(1)_Y`$ via place duality ($`K_p \leftrightarrow K_\infty`$) and finite Weyl operators on $`\mathbb{C}^p`$.
+- **Inputs and coherence window (Tables III and VI, Sec. V.G):** Separates assigned inputs from predictions ($`\mathrm{dof} = N_{\mathrm{obs}} - N_{\mathrm{input}}`$) and aligns $`\Delta\mathcal{E}_{\mathrm{coh}}`$ at $`p_0^* \approx 4.12 \times 10^{10}`$ ($`\sigma_{\mathrm{seed}} \simeq 0.7265`$, geometric factor 0.44--0.49 on $`[1.05, 1.20]`$).
+
 
 ## Citation
 
