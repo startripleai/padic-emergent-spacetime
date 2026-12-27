@@ -10,7 +10,7 @@
 
 ## Key Theoretical & Observational Highlights
 
-Companion repository for "Emergence of (3+1)-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete p-adic Energy Levels" by D. H. Oh (December 27, 2026 revision; DOI: 10.5281/zenodo.25141310).
+Companion repository for Emergence of (3+1)-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete p-adic Energy Levels.
 
 ### Overview
 
