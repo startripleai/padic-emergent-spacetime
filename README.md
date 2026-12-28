@@ -8,19 +8,9 @@
 
 ---
 
-# Emergence of (3+1)-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete p-adic Energy Levels
-
-[![DOI](https://zenodo.org)](https://doi.org)
-[![Target Journal](https://shields.io)](#citation)
-[![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
-
-**Preprint Archive (Zenodo):** [https://doi.org](https://doi.org)
-
----
-
 ## Overview
 
-This repository hosts the LaTeX source, numerical verification scripts, and publication figures for a unified number-theoretic quantum gravity framework. Unlike holographic dualities that project bulk geometry onto lower-dimensional boundaries, this model constructs macroscopic (3+1)-dimensional Lorentzian spacetime, ultraviolet (UV) finiteness, one-loop asymptotic freedom, the Standard Model gauge Lie algebras, and the dark matter sector directly from zero-dimensional, discrete, non-Archimedean (p-adic) energy states via ergodic multi-prime wave interference.
+This repository hosts numerical verification scripts, and publication figures for a unified number-theoretic quantum gravity framework. Unlike holographic dualities that project bulk geometry onto lower-dimensional boundaries, this model constructs macroscopic (3+1)-dimensional Lorentzian spacetime, ultraviolet (UV) finiteness, one-loop asymptotic freedom, the Standard Model gauge Lie algebras, and the dark matter sector directly from zero-dimensional, discrete, non-Archimedean (p-adic) energy states via ergodic multi-prime wave interference.
 
 ### Core Theoretical Pillars
 
