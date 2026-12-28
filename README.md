@@ -14,7 +14,7 @@ This repository hosts numerical verification scripts, and publication figures fo
 
 ### Core Theoretical Pillars
 
-1. **Microscopic p-adic Discreteness:** Sub-Planckian vacuum states reside on hierarchical p-adic trees (\(\mathbb{Q}_p\)) with discrete energy eigenvalues \(E_{p,k} = k E_P \ln p\) (\(k \in \mathbb{Z}^+\)).
+1. **Microscopic p-adic Discreteness:** Sub-Planckian vacuum states reside on hierarchical p-adic trees \(\mathbb{Q}_p\) with discrete energy eigenvalues \(E_{p,k} = k E_P \ln p\) (\(k \in \mathbb{Z}^+\)).
 2. **Emergent 3D Spatial Volume & SO(3,1) Lorentz Invariance:** Coherent wave interference across the three primary incommensurate prime channels (\(p \in \{2, 3, 5\}\)) closes three-wave momentum conservation (\(\mathbf{k}_1 + \mathbf{k}_2 + \mathbf{k}_3 = 0\)), generating an emergent lattice unit \(\Delta L_{\mathrm{eff}}\) and spatial volume \(\Delta V_{\mathrm{eff}} = \Delta L_{\mathrm{eff}}^3\) while suppressing Lorentz-violating operators in the infrared limit.
 3. **Curvature Singularity Resolution & UV Finiteness:** Associating virtual pair-creation/annihilation time delays with Wigner phase shifts across Riemann zeta Euler factors—regularized at resonance nodes by a quantum decoherence width \(\Gamma_p\)—bounds the Kretschmann scalar (\(K \le K_{\max} < \infty\)), resolving the classical Big Bang singularity into a geodesically complete de Sitter core. Discrete renormalization-group (RG) flow across ultrametric shells establishes one-loop asymptotic freedom in the non-Abelian p=3 color sector and multi-loop UV finiteness on compact residue shells.
 4. **Cosmological Dynamics:**
