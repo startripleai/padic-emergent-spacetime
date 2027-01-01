@@ -4,7 +4,7 @@
 
 | Publication Component | Academic Title | DOI |
 | :--- | :--- | :--- |
-| **Paper** | Emergence of $(3+1)$-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25715491.svg)](https://doi.org/10.5281/zenodo.25715491) |
+| **Paper** | Emergence of $(3+1)$-Dimensional Lorentzian Spacetime, Asymptotic Freedom, and Standard Model Lie-Algebraic Structure via Wave Interference of Discrete $p$-adic Energy Levels | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25867391.svg)](https://doi.org/10.5281/zenodo.25867391) |
 
 ---
 
@@ -25,7 +25,7 @@ If you use or reference this framework in your research, please cite:
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25715491},
+  doi          = {10.5281/zenodo.25867391},
   url          = {https://doi.org}
 }
 ```
